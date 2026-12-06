@@ -1,124 +1,460 @@
+
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+
 <meta name="description" content="A practical men's formal wear guide covering shirts, trousers, suits, shoes, fit and dressing for Indian occasions.">
+
 <title>Men's Formal Wear: A Complete Style Guide | Dapper Theory</title>
+
 <style>
-:root{--ink:#171714;--paper:#f4f1eb;--gold:#b49a70;--muted:#77736b}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,sans-serif;line-height:1.8}
-a{color:inherit;text-decoration:none}
-.top{background:var(--gold);padding:10px 5%;font-size:10px;letter-spacing:.2em;font-weight:bold;text-align:center}
-header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ddd5c8}
-.logo{font-family:Georgia,serif;font-size:24px;font-weight:bold;letter-spacing:.06em}
-.logo span{color:#9b8058;font-weight:normal}
-nav{display:flex;gap:18px;flex-wrap:wrap;font-size:11px;text-transform:uppercase;letter-spacing:.1em}
-main{max-width:850px;margin:0 auto;padding:65px 7% 90px;min-height:65vh}
-.kicker{font-size:10px;letter-spacing:.22em;color:#9b8058;font-weight:bold;text-transform:uppercase}
-h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.2}
-h1{font-size:clamp(38px,7vw,62px);margin:14px 0 20px}
-h2{font-size:29px;margin:42px 0 12px}
-h3{font-size:21px;margin:25px 0 8px}
-p,li{font-size:15px;color:#4f4c45}
-li{margin:8px 0}
-.intro{font-size:19px;color:var(--muted);max-width:700px}
-.meta{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8a8377;margin:20px 0 32px}
-.panel{background:#e9e2d6;padding:22px 25px;margin:30px 0;border-left:3px solid var(--gold)}
-.back{display:inline-block;margin-top:30px;border-bottom:1px solid var(--gold);padding-bottom:3px;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
-footer{background:var(--ink);color:var(--paper);padding:32px 7%;text-align:center}
-footer p,footer a{color:#c9c4b9;font-size:12px}
-@media(max-width:600px){header{align-items:flex-start;gap:15px;flex-direction:column}nav{gap:12px}main{padding-top:45px}}
+:root {
+  --ink: #171714;
+  --paper: #f4f1eb;
+  --gold: #b49a70;
+  --muted: #77736b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Arial, sans-serif;
+  line-height: 1.8;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.top {
+  background: var(--gold);
+  padding: 10px 5%;
+  font-size: 10px;
+  letter-spacing: .2em;
+  font-weight: bold;
+  text-align: center;
+}
+
+header {
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd5c8;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: .06em;
+}
+
+.logo span {
+  color: #9b8058;
+  font-weight: normal;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+}
+
+nav a:hover,
+footer a:hover {
+  color: var(--gold);
+}
+
+main {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 65px 7% 90px;
+  min-height: 65vh;
+}
+
+.kicker {
+  font-size: 10px;
+  letter-spacing: .22em;
+  color: #9b8058;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(38px, 7vw, 62px);
+  margin: 14px 0 20px;
+}
+
+h2 {
+  font-size: 29px;
+  margin: 42px 0 12px;
+}
+
+h3 {
+  font-size: 21px;
+  margin: 25px 0 8px;
+}
+
+p, li {
+  font-size: 15px;
+  color: #4f4c45;
+}
+
+li {
+  margin: 8px 0;
+}
+
+.intro {
+  font-size: 19px;
+  color: var(--muted);
+  max-width: 700px;
+}
+
+.meta {
+  font-size: 11px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #8a8377;
+  margin: 20px 0 32px;
+}
+
+/* FORMAL WEAR HERO IMAGE */
+
+.article-hero {
+  width: 100%;
+  margin: 28px 0 38px;
+}
+
+.article-hero img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 4px;
+}
+
+.article-hero figcaption {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.panel {
+  background: #e9e2d6;
+  padding: 22px 25px;
+  margin: 30px 0;
+  border-left: 3px solid var(--gold);
+}
+
+.back {
+  display: inline-block;
+  margin-top: 30px;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 3px;
+  font-size: 12px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+footer {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 32px 7%;
+  text-align: center;
+}
+
+footer p,
+footer a {
+  color: #c9c4b9;
+  font-size: 12px;
+}
+
+/* MOBILE DESIGN */
+
+@media(max-width:600px) {
+
+  header {
+    align-items: flex-start;
+    gap: 15px;
+    flex-direction: column;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  main {
+    padding: 45px 7% 65px;
+  }
+
+  h1 {
+    font-size: 38px;
+  }
+
+  h2 {
+    font-size: 25px;
+  }
+
+  .intro {
+    font-size: 18px;
+  }
+
+  .article-hero {
+    margin: 24px 0 32px;
+  }
+
+  .article-hero img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+  }
+
+  .article-hero figcaption {
+    padding: 0 5px;
+  }
+}
 </style>
 </head>
+
 <body>
-<div class="top">THE MODERN MAN'S GUIDE TO PERSONAL STYLE</div>
+
+<div class="top">
+THE MODERN MAN'S GUIDE TO PERSONAL STYLE
+</div>
+
 <header>
-<a class="logo" href="index.html">DAPPER <span>THEORY</span></a>
+
+<a class="logo" href="index.html">
+DAPPER <span>THEORY</span>
+</a>
+
 <nav>
 <a href="index.html">Home</a>
 <a href="journal.html">Journal</a>
 <a href="about.html">Our story</a>
 <a href="contact.html">Contact</a>
 </nav>
-</header>
-<main>
-<div class="kicker">FORMAL STYLE · STYLE GUIDE</div>
-<h1>Men's Formal Wear: A Complete Style Guide</h1>
-<p class="intro">A clear, practical guide to dressing for interviews, office days, celebrations and formal events—with comfort and context in mind.</p>
-<div class="meta">DAPPER THEORY · MEN'S STYLE GUIDE</div>
 
-<p>Formal clothing is useful for more than special occasions. Interviews, presentations, ceremonies, work events and family celebrations may all call for a more polished outfit. The best approach is to understand the expectations of the occasion, choose clothes that fit comfortably and keep the overall combination balanced.</p>
+</header>
+
+<main>
+
+<div class="kicker">
+FORMAL STYLE · STYLE GUIDE
+</div>
+
+<h1>Men's Formal Wear: A Complete Style Guide</h1>
+
+<p class="intro">
+A clear, practical guide to dressing for interviews, office days, celebrations and formal events—with comfort and context in mind.
+</p>
+
+<div class="meta">
+DAPPER THEORY · MEN'S STYLE GUIDE
+</div>
+
+<!-- FORMAL WEAR IMAGE -->
+
+<figure class="article-hero">
+
+<img
+src="formal-wear-guide.png"
+alt="Dapper Theory formal wear guide featuring a charcoal suit, white shirt, formal shoes and accessories"
+loading="eager"
+>
+
+<figcaption>
+Timeless formal style begins with the right fit, thoughtful details and classic essentials.
+</figcaption>
+
+</figure>
+
+<p>
+Formal clothing is useful for more than special occasions. Interviews, presentations, ceremonies, work events and family celebrations may all call for a more polished outfit. The best approach is to understand the expectations of the occasion, choose clothes that fit comfortably and keep the overall combination balanced.
+</p>
 
 <h2>1. Understand the dress code first</h2>
-<p>“Formal” can mean different things in different settings. A business meeting may call for a shirt and tailored trousers, while a wedding reception or evening event may call for a suit or traditional formalwear. If an invitation or organiser gives a dress code, use that as your starting point.</p>
-<p>When the dress code is unclear, consider the venue, time, event and local customs. It is usually better to look neat and appropriate than to choose an outfit that feels out of place.</p>
+
+<p>
+“Formal” can mean different things in different settings. A business meeting may call for a shirt and tailored trousers, while a wedding reception or evening event may call for a suit or traditional formalwear. If an invitation or organiser gives a dress code, use that as your starting point.
+</p>
+
+<p>
+When the dress code is unclear, consider the venue, time, event and local customs. It is usually better to look neat and appropriate than to choose an outfit that feels out of place.
+</p>
 
 <h2>2. Choose a dependable formal shirt</h2>
-<p>A well-kept shirt is a useful foundation for many formal outfits. White and light blue are versatile starting colours, while subtle stripes or small patterns can add variety where the setting allows them.</p>
+
+<p>
+A well-kept shirt is a useful foundation for many formal outfits. White and light blue are versatile starting colours, while subtle stripes or small patterns can add variety where the setting allows them.
+</p>
+
 <ul>
 <li>Check that the collar sits comfortably and does not feel tight.</li>
 <li>Make sure the shoulder seams and sleeve length work for your frame.</li>
 <li>Choose a fabric that suits the climate and the amount of time you will wear it.</li>
 <li>Follow the care label and iron or press the shirt when appropriate.</li>
 </ul>
-<p>For a conservative workplace or interview, simpler colours and patterns are often the easiest choice. For social occasions, you may have more room to experiment.</p>
+
+<p>
+For a conservative workplace or interview, simpler colours and patterns are often the easiest choice. For social occasions, you may have more room to experiment.
+</p>
 
 <h2>3. Find trousers that work with the occasion</h2>
-<p>Formal trousers should allow comfortable movement while creating a clean line. Navy, charcoal, grey and black are useful colours because they pair with many shirts and jackets. The waistband should sit securely without needing constant adjustment, and the length should work with the shoes you plan to wear.</p>
-<p>Try sitting and walking in trousers before deciding they fit well. If alterations are needed, a small adjustment by a tailor can sometimes make an existing pair more useful.</p>
+
+<p>
+Formal trousers should allow comfortable movement while creating a clean line. Navy, charcoal, grey and black are useful colours because they pair with many shirts and jackets. The waistband should sit securely without needing constant adjustment, and the length should work with the shoes you plan to wear.
+</p>
+
+<p>
+Try sitting and walking in trousers before deciding they fit well. If alterations are needed, a small adjustment by a tailor can sometimes make an existing pair more useful.
+</p>
 
 <h2>4. Know when a suit or blazer makes sense</h2>
-<p>A matching suit is appropriate for many formal business and celebratory settings, while a blazer with separate trousers can work for some smart or semi-formal occasions. Follow the event's dress code rather than assuming one option suits every situation.</p>
-<p>If choosing a suit, pay attention to the shoulders, jacket length, sleeve length and how the jacket closes. It should feel comfortable when buttoned and when moving naturally. A tailor can advise whether simple alterations are possible.</p>
+
+<p>
+A matching suit is appropriate for many formal business and celebratory settings, while a blazer with separate trousers can work for some smart or semi-formal occasions. Follow the event's dress code rather than assuming one option suits every situation.
+</p>
+
+<p>
+If choosing a suit, pay attention to the shoulders, jacket length, sleeve length and how the jacket closes. It should feel comfortable when buttoned and when moving naturally. A tailor can advise whether simple alterations are possible.
+</p>
 
 <div class="panel">
+
 <strong>Useful starting combinations</strong>
+
 <ul>
 <li>White shirt + charcoal trousers + black formal shoes.</li>
 <li>Light blue shirt + navy trousers + brown formal shoes.</li>
 <li>Navy suit + white shirt + understated tie, where a tie suits the event.</li>
 <li>Blazer + tailored trousers in a complementary shade for a smart, less formal setting.</li>
 </ul>
-<p>These are flexible examples, not strict rules. Match the formality of each item to the event.</p>
+
+<p>
+These are flexible examples, not strict rules. Match the formality of each item to the event.
+</p>
+
 </div>
 
 <h2>5. Select shoes that suit the setting</h2>
-<p>Footwear can change the formality of an outfit. Plain leather or leather-look lace-up shoes are common choices for business settings; loafers may suit some smart-casual or social occasions. Traditional Indian footwear can be appropriate with certain festive or ethnic outfits.</p>
-<p>Prioritise comfort, fit and a clean appearance. Break in new shoes before a long event when possible, and care for the material according to its instructions.</p>
+
+<p>
+Footwear can change the formality of an outfit. Plain leather or leather-look lace-up shoes are common choices for business settings; loafers may suit some smart-casual or social occasions. Traditional Indian footwear can be appropriate with certain festive or ethnic outfits.
+</p>
+
+<p>
+Prioritise comfort, fit and a clean appearance. Break in new shoes before a long event when possible, and care for the material according to its instructions.
+</p>
 
 <h2>6. Use accessories thoughtfully</h2>
-<p>A belt that coordinates with your shoes, a simple watch or a restrained tie can complete a formal outfit. A pocket square may suit some suit occasions, but it is not essential. Keep accessories appropriate to the event and avoid adding items simply to fill space.</p>
-<p>If wearing a tie, check that its width and length look balanced with the shirt collar and jacket. For many settings, a simple pattern or solid colour is easy to coordinate.</p>
+
+<p>
+A belt that coordinates with your shoes, a simple watch or a restrained tie can complete a formal outfit. A pocket square may suit some suit occasions, but it is not essential. Keep accessories appropriate to the event and avoid adding items simply to fill space.
+</p>
+
+<p>
+If wearing a tie, check that its width and length look balanced with the shirt collar and jacket. For many settings, a simple pattern or solid colour is easy to coordinate.
+</p>
 
 <h2>7. Dress for Indian weather and occasions</h2>
-<p>Formal dressing in India often involves warm weather, humidity, travel and events that continue for several hours. Breathable fabrics and comfortable construction can make a significant difference. For hot conditions, consider lighter-weight fabrics where the dress code permits them. In cooler weather or air-conditioned venues, a jacket can add warmth and structure.</p>
-<p>For weddings, festivals and family functions, the expected level of formality may include Indian traditional clothing such as a kurta set, bandhgala or other occasion-appropriate attire. Consider the host's guidance, venue and cultural context when choosing.</p>
+
+<p>
+Formal dressing in India often involves warm weather, humidity, travel and events that continue for several hours. Breathable fabrics and comfortable construction can make a significant difference. For hot conditions, consider lighter-weight fabrics where the dress code permits them. In cooler weather or air-conditioned venues, a jacket can add warmth and structure.
+</p>
+
+<p>
+For weddings, festivals and family functions, the expected level of formality may include Indian traditional clothing such as a kurta set, bandhgala or other occasion-appropriate attire. Consider the host's guidance, venue and cultural context when choosing.
+</p>
 
 <h2>8. Make grooming and garment care part of the plan</h2>
-<p>Before an event, check that clothes are clean, pressed when needed and free from loose threads or missing buttons. Store formal garments so they can keep their shape, and follow washing or dry-cleaning instructions on the label.</p>
-<p>Keep personal grooming simple and comfortable. The aim is to feel prepared and presentable, not to follow a complicated routine or buy products you do not need.</p>
+
+<p>
+Before an event, check that clothes are clean, pressed when needed and free from loose threads or missing buttons. Store formal garments so they can keep their shape, and follow washing or dry-cleaning instructions on the label.
+</p>
+
+<p>
+Keep personal grooming simple and comfortable. The aim is to feel prepared and presentable, not to follow a complicated routine or buy products you do not need.
+</p>
 
 <h2>9. Build a small, useful formal wardrobe</h2>
-<p>You do not need a large collection to cover common formal situations. Start with the pieces that match your actual needs: perhaps one versatile shirt, a pair of formal trousers and suitable shoes. Add a suit, blazer or traditional outfit when your work, studies or events make it useful.</p>
-<p>Before buying, check what you already own, whether the new item coordinates with it, the care requirements and the return or alteration policy. A garment that is comfortable and gets worn regularly is often more useful than one bought only for a trend.</p>
+
+<p>
+You do not need a large collection to cover common formal situations. Start with the pieces that match your actual needs: perhaps one versatile shirt, a pair of formal trousers and suitable shoes. Add a suit, blazer or traditional outfit when your work, studies or events make it useful.
+</p>
+
+<p>
+Before buying, check what you already own, whether the new item coordinates with it, the care requirements and the return or alteration policy. A garment that is comfortable and gets worn regularly is often more useful than one bought only for a trend.
+</p>
 
 <h2>Final thoughts</h2>
-<p>Good formal style is less about complicated rules and more about choosing clothes that respect the occasion, fit comfortably and are cared for properly. Learn the dress codes you encounter, build gradually and use simple combinations as a starting point. Confidence comes from being appropriately dressed and feeling at ease in what you wear.</p>
+
+<p>
+Good formal style is less about complicated rules and more about choosing clothes that respect the occasion, fit comfortably and are cared for properly. Learn the dress codes you encounter, build gradually and use simple combinations as a starting point. Confidence comes from being appropriately dressed and feeling at ease in what you wear.
+</p>
 
 <div class="panel">
+
 <strong>DAPPER THEORY NOTE</strong>
-<p>This guide offers general style suggestions. Dress codes vary by workplace, event, region and culture, so follow specific instructions from the organiser when available.</p>
+
+<p>
+This guide offers general style suggestions. Dress codes vary by workplace, event, region and culture, so follow specific instructions from the organiser when available.
+</p>
+
 </div>
 
-<a class="back" href="journal.html">← Back to the Style Journal</a>
+<a class="back" href="journal.html">
+← Back to the Style Journal
+</a>
+
 </main>
+
 <footer>
-<a class="logo" href="index.html">DAPPER <span>THEORY</span></a>
+
+<a class="logo" href="index.html">
+DAPPER <span>THEORY</span>
+</a>
+
 <p>STYLE IS A STATEMENT.</p>
-<p><a href="privacy-policy.html">Privacy</a> · <a href="disclaimer.html">Disclaimer</a> · <a href="contact.html">Contact</a></p>
+
+<p>
+<a href="privacy-policy.html">Privacy</a> ·
+<a href="disclaimer.html">Disclaimer</a> ·
+<a href="contact.html">Contact</a>
+</p>
+
 <p>© 2026 Dapper Theory. All rights reserved.</p>
+
 </footer>
+
 </body>
 </html>

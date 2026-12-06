@@ -1,149 +1,572 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="A practical guide to men's traditional Indian wear, including kurtas, festive outfits, Nehru jackets, footwear, colours and thoughtful styling.">
-<title>Men's Traditional Wear: A Complete Style Guide | Dapper Theory</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="The complete men's traditional wear guide. Explore kurta pajamas, sherwanis, Nehru jackets, Indo-Western outfits, footwear and ethnic styling tips.">
+
+<title>The Ultimate Guide to Men's Traditional Wear | Dapper Theory</title>
+
 <style>
-:root{--ink:#171714;--paper:#f4f1eb;--gold:#b49a70;--muted:#77736b;--line:#ddd5c8}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,sans-serif;line-height:1.8}
-a{color:inherit;text-decoration:none}
-.top{background:var(--gold);padding:10px 5%;font-size:10px;letter-spacing:.2em;font-weight:bold;text-align:center}
-header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
-.logo{font-family:Georgia,serif;font-size:24px;font-weight:bold;letter-spacing:.06em}
-.logo span{color:#9b8058;font-weight:normal}
-nav{display:flex;gap:18px;flex-wrap:wrap;font-size:11px;text-transform:uppercase;letter-spacing:.1em}
-main{max-width:900px;margin:0 auto;padding:62px 7% 90px}
-.kicker{font-size:10px;letter-spacing:.22em;color:#9b8058;font-weight:bold;text-transform:uppercase}
-h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.2}
-h1{font-size:clamp(38px,7vw,64px);margin:12px 0 20px}
-h2{font-size:29px;margin:46px 0 12px}
-h3{font-size:21px;margin:26px 0 8px}
-p,li{font-size:15px;color:#4f4c45}
-li{margin:8px 0}
-.intro{font-size:18px;color:var(--muted);max-width:700px}
-.meta{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:22px 0 30px}
-.panel{background:#e9e2d6;padding:22px 25px;margin:28px 0;border-left:3px solid var(--gold)}
-.article-link{display:inline-block;margin-top:16px;border-bottom:1px solid var(--gold);padding-bottom:3px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#806b4d;font-weight:bold}
-footer{background:var(--ink);color:var(--paper);padding:32px 7%;text-align:center}
-footer p,footer a{color:#c9c4b9;font-size:12px}
-@media(max-width:600px){header{align-items:flex-start;gap:15px;flex-direction:column}nav{gap:12px}main{padding-top:44px}}
+:root {
+    --ink: #171714;
+    --paper: #f4f1e9;
+    --gold: #b69a61;
+    --muted: #77746d;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.8;
+}
+
+header {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: var(--gold);
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 23px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--paper);
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.article-container {
+    max-width: 900px;
+    margin: 55px auto;
+    padding: 0 24px;
+}
+
+.category {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(34px, 6vw, 54px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+    color: var(--ink);
+}
+
+.meta {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 28px;
+}
+
+.article-hero {
+    margin: 0 0 35px;
+}
+
+.article-hero img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    border-radius: 3px;
+}
+
+.article-hero figcaption {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.intro {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-size: 29px;
+    margin: 42px 0 15px;
+    line-height: 1.35;
+}
+
+h3 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin: 24px 0 9px;
+}
+
+p {
+    margin-bottom: 17px;
+    font-size: 15px;
+}
+
+ul, ol {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+li {
+    margin-bottom: 9px;
+    font-size: 15px;
+}
+
+strong {
+    color: #28251e;
+}
+
+.tip {
+    background: #e9e3d6;
+    border-left: 4px solid var(--gold);
+    padding: 19px 22px;
+    margin: 25px 0;
+    font-size: 15px;
+}
+
+.checklist {
+    background: #ebe6db;
+    padding: 25px;
+    margin: 25px 0;
+}
+
+.checklist ul {
+    list-style: none;
+    padding: 0;
+}
+
+.checklist li::before {
+    content: "✓";
+    color: #9b8049;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+footer {
+    background: var(--ink);
+    color: var(--paper);
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 65px;
+}
+
+.footer-logo {
+    color: var(--gold);
+    font-family: Georgia, serif;
+    font-size: 23px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #c8c3b8;
+    font-size: 13px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin: 18px 0;
+}
+
+.footer-links a {
+    color: var(--paper);
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 19px 5%;
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .article-container {
+        margin: 35px auto;
+        padding: 0 19px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .intro {
+        font-size: 17px;
+    }
+}
 </style>
 </head>
+
 <body>
-<div class="top">THE MODERN MAN'S GUIDE TO PERSONAL STYLE</div>
+
 <header>
-<a class="logo" href="index.html">DAPPER <span>THEORY</span></a>
-<nav>
-<a href="index.html">Home</a>
-<a href="journal.html">Journal</a>
-<a href="about.html">Our story</a>
-<a href="contact.html">Contact</a>
-</nav>
+    <a href="index.html" class="logo">DAPPER THEORY</a>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="journal.html">JOURNAL</a>
+        <a href="about.html">ABOUT</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
 </header>
 
-<main>
-<div class="kicker">STYLE GUIDE · TRADITIONAL WEAR</div>
-<h1>Men's Traditional Wear: A Complete Style Guide</h1>
-<p class="intro">Indian traditional clothing offers plenty of ways to dress for celebrations, family gatherings and cultural occasions. The key is to choose an outfit that suits the event, feels comfortable and reflects your personal style.</p>
-<div class="meta">DAPPER THEORY EDITORIAL · STYLE GUIDE</div>
+<main class="article-container">
 
-<div class="panel">
-<strong>In this guide</strong>
-<p>Explore kurta styles, occasion-ready combinations, Nehru jackets, fabrics, colours, footwear, accessories and practical care tips for Indian traditional wear.</p>
-</div>
+    <div class="category">STYLE GUIDES / ETHNIC FASHION</div>
 
-<h2>01 — Understand the occasion</h2>
-<p>Start by considering where you are going and what the event calls for. A relaxed family lunch, a festive celebration, a wedding ceremony and a formal cultural event may all have different expectations. When in doubt, check the invitation or ask the host about the dress code.</p>
-<ul>
-<li><strong>Casual gathering:</strong> A simple cotton kurta with comfortable trousers can be a thoughtful choice.</li>
-<li><strong>Festive occasion:</strong> A kurta set in a richer colour or with subtle detailing may feel appropriate.</li>
-<li><strong>Wedding event:</strong> Consider the time, venue and formality. A kurta with a Nehru jacket or a more structured traditional set can work well.</li>
-<li><strong>Formal celebration:</strong> Choose clean, well-finished clothing and accessories that suit the event without making the outfit difficult to wear.</li>
-</ul>
+    <h1>The Ultimate Guide to Men's Traditional Wear</h1>
 
-<h2>02 — Choose a kurta that works for you</h2>
-<p>The kurta is one of the most versatile pieces in men's traditional clothing. It can be styled simply for everyday wear or dressed up for special occasions.</p>
-<ul>
-<li><strong>Short kurta:</strong> Often pairs easily with jeans or straight trousers for a relaxed fusion look.</li>
-<li><strong>Classic straight kurta:</strong> A versatile option that can be worn with churidar, pajama-style bottoms or straight trousers.</li>
-<li><strong>Long kurta:</strong> Can create a more traditional silhouette, especially when paired with suitable bottoms and footwear.</li>
-<li><strong>Detailed kurta:</strong> Embroidery, texture or a distinctive collar can add interest for festive events. Let one feature lead the outfit.</li>
-</ul>
-<p>Pay attention to shoulder comfort, sleeve length, ease of movement and the overall length. The garment should allow you to sit, walk and move comfortably.</p>
+    <div class="meta">
+        By Dapper Theory Editorial Team | Men's Fashion & Style
+    </div>
 
-<h2>03 — Select fabrics for the weather</h2>
-<p>Fabric affects comfort as much as appearance. For warm days and daytime events, breathable cotton and lightweight cotton blends are often practical. Linen can offer a relaxed texture, though it may crease more easily. For cooler evenings or more formal celebrations, a suitable silk blend or other structured fabric may be an option.</p>
-<p>Always check the care label and consider the venue, season and how long you will be wearing the outfit. A beautiful garment is more enjoyable when it feels comfortable throughout the event.</p>
+    <figure class="article-hero">
+        <img
+            src="traditional-wear-guide.png"
+            alt="Men's traditional Indian ethnic wear style guide"
+            loading="eager"
+        >
+        <figcaption>
+            A modern approach to timeless Indian traditional fashion.
+        </figcaption>
+    </figure>
 
-<h2>04 — Build balanced outfit combinations</h2>
-<h3>The simple festive look</h3>
-<p>Pair a solid-colour kurta with coordinated pajama-style bottoms and clean traditional footwear. Keep accessories minimal so the outfit feels easy and composed.</p>
-<h3>The layered celebration look</h3>
-<p>Add a Nehru jacket over a plain or subtly textured kurta. Choose complementary colours and make sure the jacket allows comfortable movement when buttoned or worn open.</p>
-<h3>The relaxed fusion look</h3>
-<p>Try a shorter kurta with straight-fit trousers or clean jeans. This can work for informal gatherings where a full traditional set is not required.</p>
+    <p class="intro">
+        Traditional Indian clothing is more than just fashion. It represents
+        culture, craftsmanship and personal style. From a simple kurta pajama
+        to an elegant sherwani, men's ethnic wear offers countless ways to
+        dress with confidence and sophistication.
+    </p>
 
-<h2>05 — Style a Nehru jacket thoughtfully</h2>
-<p>A Nehru jacket can add structure and a little formality to a traditional outfit. It works particularly well over a simple kurta when the colours and fabrics complement one another.</p>
-<ul>
-<li>For a versatile combination, pair a neutral jacket with a kurta in a complementary shade.</li>
-<li>If the kurta has prominent embroidery or a bold pattern, consider a simpler jacket.</li>
-<li>Check that the armholes, shoulders and front closure feel comfortable.</li>
-<li>For a more relaxed event, wearing the kurta without a jacket may be the better choice.</li>
-</ul>
+    <p>
+        Whether you are attending a wedding, celebrating a festival, joining
+        a family function or simply exploring ethnic fashion, the right
+        outfit can make a lasting impression. This guide covers the essentials
+        of men's traditional wear and explains how to style each piece
+        thoughtfully.
+    </p>
 
-<h2>06 — Use colour with care</h2>
-<p>Traditional clothing can include everything from soft neutrals to vivid festive colours. Ivory, cream, beige, navy, olive and muted pastels can be easy to coordinate. Deeper shades and brighter colours may suit some celebrations, depending on the setting and personal preference.</p>
-<p>Try keeping the main outfit to one or two complementary colours. If you choose a strongly coloured kurta, simpler bottoms and accessories can help balance the look. There is no universal colour rule; consider the occasion and wear shades you enjoy.</p>
+    <h2>1. Kurta Pajama: The Timeless Essential</h2>
 
-<h2>07 — Choose suitable footwear</h2>
-<p>Footwear should complement the outfit and suit the venue. Mojaris or juttis are traditional options for many festive looks. Clean leather or fabric sandals may suit more relaxed settings, while simple formal shoes can work with some fusion outfits.</p>
-<ul>
-<li>Make sure the pair fits comfortably, especially if the event involves standing or walking.</li>
-<li>Consider the surface and weather at the venue.</li>
-<li>Keep footwear clean and in good condition.</li>
-<li>Try the complete outfit together before the event to check that the colours and proportions work.</li>
-</ul>
+    <p>
+        The kurta pajama is one of the most versatile combinations in Indian
+        menswear. Its simple silhouette makes it suitable for casual family
+        gatherings, festivals and semi-formal occasions.
+    </p>
 
-<h2>08 — Keep accessories purposeful</h2>
-<p>A watch, pocket square, understated bracelet or simple stole can add a finishing touch. Choose accessories based on the event and the outfit rather than adding several items automatically.</p>
-<p>If your kurta or jacket already has detailed work, keep other accessories understated. If the outfit is plain, one carefully chosen accessory can add interest.</p>
+    <h3>Choosing the Right Kurta</h3>
 
-<h2>09 — Fit, finishing and garment care</h2>
-<p>Good presentation often comes down to small details. Make sure the outfit is clean, appropriately pressed and comfortable. Check buttons, seams and hems before an event. Follow the garment's care label, especially for delicate fabrics, embroidery and embellished pieces.</p>
-<ul>
-<li>Store festive clothing clean and completely dry.</li>
-<li>Use suitable hangers or folded storage depending on the fabric.</li>
-<li>Keep delicate or embellished garments separate to reduce snagging.</li>
-<li>Follow care instructions rather than assuming every garment can be machine-washed.</li>
-<li>Repair loose buttons or minor stitching issues before the next wear.</li>
-</ul>
+    <ul>
+        <li><strong>Cotton:</strong> A comfortable option for everyday wear and daytime events.</li>
+        <li><strong>Linen:</strong> Offers a relaxed, refined appearance.</li>
+        <li><strong>Silk blends:</strong> Suitable for festive and special occasions.</li>
+        <li><strong>Chikankari:</strong> Adds subtle embroidery and traditional character.</li>
+    </ul>
 
-<h2>10 — Buy thoughtfully and wear pieces again</h2>
-<p>Traditional outfits can often be restyled instead of saved for only one occasion. A kurta may work with different bottoms; a Nehru jacket can be paired with more than one kurta; and a simple stole or footwear change can alter the overall feel.</p>
-<p>Before purchasing, think about how often you might wear the item, whether it works with clothes you already own and whether the fabric suits your climate. Check measurements, size charts, return policies and care requirements when shopping online.</p>
+    <h3>Popular Kurta Colours</h3>
 
-<h2>11 — Make traditional style personal</h2>
-<p>Traditional clothing is not one fixed look. Regional textiles, craft traditions, family preferences and modern design all contribute to the variety of Indian menswear. You can appreciate these influences while choosing the pieces, colours and combinations that feel right for you.</p>
-<p>Dress for the occasion, respect its context and prioritise comfort. A considered outfit does not need to be complicated or expensive.</p>
+    <p>
+        White, ivory, beige, pastel blue and olive are versatile choices.
+        For celebrations, deeper shades such as maroon, navy and bottle green
+        can create a richer look.
+    </p>
 
-<div class="panel">
-<strong>Final takeaway</strong>
-<p>Start with the occasion, choose a comfortable kurta and suitable fabric, then coordinate your bottoms, footwear and accessories. A few versatile traditional pieces can create outfits for many different gatherings.</p>
-</div>
+    <div class="tip">
+        <strong>Style Tip:</strong> Pair a simple solid kurta with well-fitted
+        pajama trousers and clean traditional footwear for an effortlessly
+        polished outfit.
+    </div>
 
-<p><strong>Editorial note:</strong> This guide offers general style inspiration. Regional customs and event dress codes vary, so check what is appropriate for the specific occasion.</p>
-<a class="article-link" href="journal.html">← Back to the style journal</a>
+    <h2>2. Sherwani: Traditional Wedding Elegance</h2>
+
+    <p>
+        A sherwani is a classic choice for weddings and grand celebrations.
+        Its structured design, decorative buttons and detailed craftsmanship
+        give it a formal traditional appearance.
+    </p>
+
+    <h3>What to Look For</h3>
+
+    <ul>
+        <li>Choose a comfortable fit that allows easy movement.</li>
+        <li>Look for embroidery that complements rather than overwhelms the outfit.</li>
+        <li>Consider ivory, cream, gold, navy or maroon.</li>
+        <li>Check the quality of the fabric, lining and finishing.</li>
+    </ul>
+
+    <p>
+        A sherwani can be paired with churidar trousers, fitted pants or
+        traditional bottoms depending on its design. A coordinating stole
+        can complete the outfit.
+    </p>
+
+    <h2>3. Nehru Jackets: A Versatile Layer</h2>
+
+    <p>
+        The Nehru jacket is a practical way to add structure and personality
+        to traditional outfits. It works particularly well over a plain kurta
+        and can also be styled with a simple shirt for an Indo-Western look.
+    </p>
+
+    <h3>Styling Ideas</h3>
+
+    <ul>
+        <li>Wear a beige Nehru jacket over a white kurta for a classic combination.</li>
+        <li>Try a dark navy jacket with a light-coloured kurta.</li>
+        <li>Choose subtle woven patterns for a refined festive appearance.</li>
+        <li>Keep accessories minimal when the jacket has detailed embroidery.</li>
+    </ul>
+
+    <h2>4. Indo-Western Outfits: Modern Meets Traditional</h2>
+
+    <p>
+        Indo-Western fashion combines traditional Indian elements with
+        contemporary silhouettes. It is a good option for people who want
+        something different while retaining a connection to ethnic style.
+    </p>
+
+    <h3>Popular Combinations</h3>
+
+    <ul>
+        <li>Short kurta with tailored trousers.</li>
+        <li>Long jacket with a simple kurta set.</li>
+        <li>Asymmetrical kurta with clean, fitted bottoms.</li>
+        <li>Structured ethnic jacket with a plain shirt and trousers.</li>
+    </ul>
+
+    <p>
+        The key is balance. If the outfit has an unusual cut or strong
+        detailing, keep the remaining pieces simple.
+    </p>
+
+    <h2>5. Traditional Footwear: Complete the Look</h2>
+
+    <p>
+        Footwear plays an important role in traditional styling. The right
+        pair should complement the outfit and remain comfortable throughout
+        the occasion.
+    </p>
+
+    <h3>Popular Options</h3>
+
+    <ul>
+        <li><strong>Mojaris:</strong> A classic choice for kurtas and sherwanis.</li>
+        <li><strong>Juttis:</strong> Available in simple, embroidered and decorative designs.</li>
+        <li><strong>Kolhapuri sandals:</strong> Work well with relaxed ethnic outfits.</li>
+        <li><strong>Leather sandals:</strong> A versatile option for casual traditional wear.</li>
+    </ul>
+
+    <div class="tip">
+        <strong>Style Tip:</strong> Match the formality of your footwear with
+        the outfit. Heavily decorated footwear is not necessary for a simple
+        everyday kurta.
+    </div>
+
+    <h2>6. Colours and Fabrics: Making the Right Choice</h2>
+
+    <p>
+        Fabric and colour influence the overall feel of an ethnic outfit.
+        Consider the occasion, weather and comfort before choosing a look.
+    </p>
+
+    <h3>Useful Colour Combinations</h3>
+
+    <ul>
+        <li>Ivory with beige for understated elegance.</li>
+        <li>White with navy for a clean contrast.</li>
+        <li>Black with muted gold for evening occasions.</li>
+        <li>Olive with cream for a relaxed traditional look.</li>
+        <li>Maroon with ivory for festive styling.</li>
+    </ul>
+
+    <h3>Understanding Fabrics</h3>
+
+    <p>
+        Cotton and linen are useful for warm weather and daytime gatherings.
+        Silk, brocade and velvet are often selected for more formal
+        celebrations. Always check the fabric care instructions before buying.
+    </p>
+
+    <h2>7. Accessories: The Finishing Touch</h2>
+
+    <p>
+        Accessories can add personality to traditional outfits, but a
+        thoughtful approach usually works better than wearing too many
+        statement pieces at once.
+    </p>
+
+    <ul>
+        <li><strong>Watches:</strong> A simple classic watch can complement many ethnic outfits.</li>
+        <li><strong>Pocket squares:</strong> Useful with Nehru jackets and structured layers.</li>
+        <li><strong>Stoles:</strong> Add an extra traditional element to festive outfits.</li>
+        <li><strong>Brooches:</strong> Can be used as a subtle detail on formal jackets.</li>
+        <li><strong>Buttons:</strong> Decorative buttons can enhance a simple ethnic jacket.</li>
+    </ul>
+
+    <p>
+        Choose accessories that complement the colours and details of your
+        clothing instead of competing with them.
+    </p>
+
+    <h2>8. Occasion-Wise Traditional Outfit Ideas</h2>
+
+    <h3>Festivals</h3>
+    <p>
+        A cotton or linen kurta with comfortable pajama trousers and simple
+        mojaris creates an easy festive outfit.
+    </p>
+
+    <h3>Weddings</h3>
+    <p>
+        A sherwani or a detailed kurta with a Nehru jacket can work well for
+        wedding celebrations. Choose the level of detailing according to
+        the event.
+    </p>
+
+    <h3>Family Functions</h3>
+    <p>
+        A solid kurta with a contrasting jacket offers a balanced look that
+        feels traditional without being overly formal.
+    </p>
+
+    <h3>Casual Gatherings</h3>
+    <p>
+        A lightweight kurta with straight-fit trousers and sandals is a
+        comfortable option for relaxed occasions.
+    </p>
+
+    <h2>9. Common Traditional Styling Mistakes to Avoid</h2>
+
+    <ul>
+        <li>Wearing clothes that are too tight or excessively loose.</li>
+        <li>Combining too many competing colours and patterns.</li>
+        <li>Ignoring comfort when selecting festive clothing.</li>
+        <li>Choosing footwear that does not suit the outfit.</li>
+        <li>Overusing accessories and decorative details.</li>
+        <li>Ignoring fabric care and garment finishing.</li>
+    </ul>
+
+    <p>
+        A well-balanced outfit is often more effective than one with too many
+        statement elements. Focus on fit, comfort and thoughtful coordination.
+    </p>
+
+    <h2>Your Traditional Wear Checklist</h2>
+
+    <div class="checklist">
+        <ul>
+            <li>A versatile solid-colour kurta</li>
+            <li>A comfortable pajama or tailored trouser</li>
+            <li>A Nehru jacket for layering</li>
+            <li>A festive outfit for special occasions</li>
+            <li>A pair of traditional footwear</li>
+            <li>A simple accessory that complements your style</li>
+        </ul>
+    </div>
+
+    <h2>Final Thoughts</h2>
+
+    <p>
+        Traditional wear remains an important part of men's fashion because
+        it brings together heritage, craftsmanship and personal expression.
+        You do not need an elaborate outfit to dress well. A thoughtfully
+        selected kurta, a well-fitted jacket and suitable footwear can create
+        a polished appearance.
+    </p>
+
+    <p>
+        Explore different fabrics, experiment with classic colour
+        combinations and choose clothing that feels comfortable and
+        appropriate for the occasion. The best traditional style is one
+        that feels authentic to you.
+    </p>
+
+    <p>
+        At <strong>Dapper Theory</strong>, we believe good style is not about
+        following every trend. It is about understanding what works and
+        wearing it with confidence.
+    </p>
+
 </main>
 
 <footer>
-<a class="logo" href="index.html">DAPPER <span>THEORY</span></a>
-<p>STYLE IS A STATEMENT.</p>
-<p><a href="privacy-policy.html">Privacy</a> · <a href="disclaimer.html">Disclaimer</a> · <a href="contact.html">Contact</a></p>
-<p>© 2026 Dapper Theory. All rights reserved.</p>
+    <div class="footer-logo">DAPPER THEORY</div>
+
+    <p>Classic Style. Modern Perspective.</p>
+
+    <div class="footer-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="disclaimer.html">Disclaimer</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <p>© 2026 Dapper Theory. All Rights Reserved.</p>
 </footer>
+
 </body>
 </html>

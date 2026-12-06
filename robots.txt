@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://98mohit6762-byte.github.io/dapper-theory/sitemap.xml

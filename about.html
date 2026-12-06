@@ -1,4 +1,4 @@
-```html
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -9,6 +9,8 @@
 <meta name="theme-color" content="#f4f1eb">
 
 <title>About Dapper Theory | Our Story</title>
+
+<link rel="canonical" href="https://98mohit6762-byte.github.io/dapper-theory/about.html">
 
 <style>
 :root{
@@ -69,6 +71,11 @@ flex-wrap:wrap;
 font-size:11px;
 text-transform:uppercase;
 letter-spacing:.1em
+}
+
+nav a[aria-current="page"]{
+color:#9b8058;
+font-weight:bold
 }
 
 main{
@@ -134,6 +141,10 @@ letter-spacing:.12em;
 margin-top:12px
 }
 
+.btn:hover{
+background:#a78d65
+}
+
 footer{
 background:var(--ink);
 color:var(--paper);
@@ -170,14 +181,14 @@ THE MODERN MAN'S GUIDE TO PERSONAL STYLE
 
 <header>
 
-<a class="logo" href="index.html">
+<a class="logo" href="index.html" aria-label="Dapper Theory home">
 DAPPER <span>THEORY</span>
 </a>
 
 <nav aria-label="Main navigation">
 <a href="index.html">Home</a>
 <a href="journal.html">Journal</a>
-<a href="about.html">Our Story</a>
+<a href="about.html" aria-current="page">Our Story</a>
 <a href="contact.html">Contact</a>
 </nav>
 
@@ -273,4 +284,3 @@ DAPPER <span>THEORY</span>
 
 </body>
 </html>
-```

@@ -1,62 +1,314 @@
+
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+
 <meta name="description" content="A practical guide to men's casual wear in India, from everyday basics to easy outfit combinations.">
+
 <title>The Ultimate Guide to Men's Casual Wear | Dapper Theory</title>
+
 <style>
-:root{--ink:#171714;--paper:#f4f1eb;--gold:#b49a70;--muted:#77736b}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,sans-serif;line-height:1.8}
-a{color:inherit;text-decoration:none}
-.top{background:var(--gold);padding:10px 5%;font-size:10px;letter-spacing:.2em;font-weight:bold;text-align:center}
-header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ddd5c8}
-.logo{font-family:Georgia,serif;font-size:24px;font-weight:bold;letter-spacing:.06em}
-.logo span{color:#9b8058;font-weight:normal}
-nav{display:flex;gap:18px;flex-wrap:wrap;font-size:11px;text-transform:uppercase;letter-spacing:.1em}
-main{max-width:850px;margin:0 auto;padding:65px 7% 90px;min-height:65vh}
-.kicker{font-size:10px;letter-spacing:.22em;color:#9b8058;font-weight:bold;text-transform:uppercase}
-h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.2}
-h1{font-size:clamp(38px,7vw,62px);margin:14px 0 20px}
-h2{font-size:29px;margin:42px 0 12px}
-h3{font-size:21px;margin:25px 0 8px}
-p,li{font-size:15px;color:#4f4c45}
-li{margin:8px 0}
-.intro{font-size:19px;color:var(--muted);max-width:700px}
-.meta{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8a8377;margin:20px 0 32px}
-.panel{background:#e9e2d6;padding:22px 25px;margin:30px 0;border-left:3px solid var(--gold)}
-.back{display:inline-block;margin-top:30px;border-bottom:1px solid var(--gold);padding-bottom:3px;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
-footer{background:var(--ink);color:var(--paper);padding:32px 7%;text-align:center}
-footer p,footer a{color:#c9c4b9;font-size:12px}
-@media(max-width:600px){header{align-items:flex-start;gap:15px;flex-direction:column}nav{gap:12px}main{padding-top:45px}}
+:root {
+  --ink:#171714;
+  --paper:#f4f1eb;
+  --gold:#b49a70;
+  --muted:#77736b;
+}
+
+* {
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Arial,sans-serif;
+  line-height:1.8;
+}
+
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+.top {
+  background:var(--gold);
+  padding:10px 5%;
+  font-size:10px;
+  letter-spacing:.2em;
+  font-weight:bold;
+  text-align:center;
+}
+
+header {
+  padding:22px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid #ddd5c8;
+}
+
+.logo {
+  font-family:Georgia,serif;
+  font-size:24px;
+  font-weight:bold;
+  letter-spacing:.06em;
+}
+
+.logo span {
+  color:#9b8058;
+  font-weight:normal;
+}
+
+nav {
+  display:flex;
+  gap:18px;
+  flex-wrap:wrap;
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:.1em;
+}
+
+nav a:hover,
+footer a:hover {
+  color:var(--gold);
+}
+
+main {
+  max-width:850px;
+  margin:0 auto;
+  padding:65px 7% 90px;
+  min-height:65vh;
+}
+
+.kicker {
+  font-size:10px;
+  letter-spacing:.22em;
+  color:#9b8058;
+  font-weight:bold;
+  text-transform:uppercase;
+}
+
+h1,h2,h3 {
+  font-family:Georgia,serif;
+  font-weight:normal;
+  line-height:1.2;
+}
+
+h1 {
+  font-size:clamp(38px,7vw,62px);
+  margin:14px 0 20px;
+}
+
+h2 {
+  font-size:29px;
+  margin:42px 0 12px;
+}
+
+h3 {
+  font-size:21px;
+  margin:25px 0 8px;
+}
+
+p,li {
+  font-size:15px;
+  color:#4f4c45;
+}
+
+li {
+  margin:8px 0;
+}
+
+.intro {
+  font-size:19px;
+  color:var(--muted);
+  max-width:700px;
+}
+
+.meta {
+  font-size:11px;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:#8a8377;
+  margin:20px 0 32px;
+}
+
+/* CASUAL WEAR HERO IMAGE */
+
+.article-hero {
+  width:100%;
+  margin:28px 0 38px;
+}
+
+.article-hero img {
+  display:block;
+  width:100%;
+  max-width:100%;
+  height:auto;
+  aspect-ratio:auto;
+  object-fit:contain;
+  object-position:center;
+  border-radius:4px;
+}
+
+.article-hero figcaption {
+  margin-top:10px;
+  font-size:12px;
+  color:var(--muted);
+  text-align:center;
+  font-style:italic;
+  line-height:1.7;
+}
+
+.panel {
+  background:#e9e2d6;
+  padding:22px 25px;
+  margin:30px 0;
+  border-left:3px solid var(--gold);
+}
+
+.back {
+  display:inline-block;
+  margin-top:30px;
+  border-bottom:1px solid var(--gold);
+  padding-bottom:3px;
+  font-size:12px;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+}
+
+footer {
+  background:var(--ink);
+  color:var(--paper);
+  padding:32px 7%;
+  text-align:center;
+}
+
+footer p,
+footer a {
+  color:#c9c4b9;
+  font-size:12px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:600px) {
+
+  header {
+    align-items:flex-start;
+    gap:15px;
+    flex-direction:column;
+  }
+
+  nav {
+    gap:12px;
+  }
+
+  main {
+    padding:45px 7% 65px;
+  }
+
+  h1 {
+    font-size:38px;
+  }
+
+  h2 {
+    font-size:25px;
+  }
+
+  .intro {
+    font-size:18px;
+  }
+
+  .article-hero {
+    width:100%;
+    margin:24px 0 32px;
+  }
+
+  .article-hero img {
+    display:block;
+    width:100%;
+    max-width:100%;
+    height:auto;
+    aspect-ratio:auto;
+    object-fit:contain;
+    object-position:center;
+  }
+
+  .article-hero figcaption {
+    padding:0 5px;
+  }
+}
 </style>
 </head>
+
 <body>
-<div class="top">THE MODERN MAN'S GUIDE TO PERSONAL STYLE</div>
+
+<div class="top">
+THE MODERN MAN'S GUIDE TO PERSONAL STYLE
+</div>
+
 <header>
-<a class="logo" href="index.html">DAPPER <span>THEORY</span></a>
+
+<a class="logo" href="index.html">
+DAPPER <span>THEORY</span>
+</a>
+
 <nav>
 <a href="index.html">Home</a>
 <a href="journal.html">Journal</a>
 <a href="about.html">Our story</a>
 <a href="contact.html">Contact</a>
 </nav>
+
 </header>
+
 <main>
+
 <div class="kicker">CASUAL STYLE · STYLE GUIDE</div>
 
 <h1>The Ultimate Guide to Men's Casual Wear</h1>
 
-<p class="intro">A practical guide to everyday men's style in India, with comfortable outfits, versatile combinations and simple wardrobe advice.</p>
+<p class="intro">
+A practical guide to everyday men's style in India, with comfortable outfits, versatile combinations and simple wardrobe advice.
+</p>
 
-<div class="meta">DAPPER THEORY · MEN'S STYLE GUIDE · 7 MINUTE READ</div>
+<div class="meta">
+DAPPER THEORY · MEN'S STYLE GUIDE · 7 MINUTE READ
+</div>
 
-<p>Casual wear is what many people reach for most often. It works for college, relaxed weekends, shopping trips, travel and meeting friends. The challenge is finding clothes that feel comfortable while still looking considered. You do not need a wardrobe full of trends. A few useful pieces and an understanding of how to combine them can make everyday dressing much simpler.</p>
+<!-- CASUAL WEAR HERO IMAGE -->
+
+<figure class="article-hero">
+
+<img
+src="casual-wear-guide.png"
+alt="Men's casual wear style guide featuring versatile everyday clothing and casual outfit combinations"
+loading="eager"
+>
+
+<figcaption>
+Everyday casual style built around comfort, versatility and timeless essentials.
+</figcaption>
+
+</figure>
+
+<p>
+Casual wear is what many people reach for most often. It works for college, relaxed weekends, shopping trips, travel and meeting friends. The challenge is finding clothes that feel comfortable while still looking considered. You do not need a wardrobe full of trends. A few useful pieces and an understanding of how to combine them can make everyday dressing much simpler.
+</p>
 
 <h2>1. Understand the Occasion</h2>
 
-<p>Start by considering where you are going and what you will be doing. A long day of walking calls for comfortable footwear, while a family lunch may suit a slightly more polished combination.</p>
+<p>
+Start by considering where you are going and what you will be doing. A long day of walking calls for comfortable footwear, while a family lunch may suit a slightly more polished combination.
+</p>
 
 <ul>
 <li><strong>Everyday errands:</strong> A comfortable T-shirt with jeans or casual trousers.</li>
@@ -68,7 +320,9 @@ footer p,footer a{color:#c9c4b9;font-size:12px}
 
 <h2>2. Choose Useful Wardrobe Basics</h2>
 
-<p>Build around items that suit your routine. Before shopping, check what you already own and identify what is genuinely missing.</p>
+<p>
+Build around items that suit your routine. Before shopping, check what you already own and identify what is genuinely missing.
+</p>
 
 <ul>
 <li><strong>Plain T-shirts:</strong> Useful for everyday outfits and layering.</li>
@@ -81,23 +335,39 @@ footer p,footer a{color:#c9c4b9;font-size:12px}
 
 <h2>3. Try These Easy Outfit Combinations</h2>
 
-<p>Here are some combinations you can create with commonly available wardrobe pieces.</p>
+<p>
+Here are some combinations you can create with commonly available wardrobe pieces.
+</p>
 
 <h3>Look 1: Everyday Casual</h3>
-<p>A plain T-shirt with blue jeans and comfortable sneakers. This is a simple option for errands, relaxed outings and everyday activities.</p>
+
+<p>
+A plain T-shirt with blue jeans and comfortable sneakers. This is a simple option for errands, relaxed outings and everyday activities.
+</p>
 
 <h3>Look 2: Smart Casual</h3>
-<p>A casual button-down shirt with beige or navy chinos. This combination can work for a lunch outing or an informal gathering.</p>
+
+<p>
+A casual button-down shirt with beige or navy chinos. This combination can work for a lunch outing or an informal gathering.
+</p>
 
 <h3>Look 3: Relaxed Layering</h3>
-<p>Wear an open overshirt over a plain T-shirt with jeans. Adjust the fabric and number of layers according to the weather.</p>
+
+<p>
+Wear an open overshirt over a plain T-shirt with jeans. Adjust the fabric and number of layers according to the weather.
+</p>
 
 <h3>Look 4: Comfortable Travel</h3>
-<p>Choose a breathable T-shirt, relaxed trousers and supportive footwear. Carry a light layer if you expect changing temperatures.</p>
+
+<p>
+Choose a breathable T-shirt, relaxed trousers and supportive footwear. Carry a light layer if you expect changing temperatures.
+</p>
 
 <h2>4. Make Colours Work Together</h2>
 
-<p>Neutral colours can make outfit planning easier. Navy, white, cream, grey, olive, beige and black are useful starting points because they can be combined in different ways.</p>
+<p>
+Neutral colours can make outfit planning easier. Navy, white, cream, grey, olive, beige and black are useful starting points because they can be combined in different ways.
+</p>
 
 <ul>
 <li>White T-shirt with blue jeans.</li>
@@ -106,11 +376,15 @@ footer p,footer a{color:#c9c4b9;font-size:12px}
 <li>Olive overshirt with a cream T-shirt.</li>
 </ul>
 
-<p>You can also experiment with brighter shades, prints and patterns. There is no fixed colour formula. Choose combinations that you enjoy wearing.</p>
+<p>
+You can also experiment with brighter shades, prints and patterns. There is no fixed colour formula. Choose combinations that you enjoy wearing.
+</p>
 
 <h2>5. Dress for the Indian Climate</h2>
 
-<p>Weather differs across India, so choose fabrics and layers according to your location.</p>
+<p>
+Weather differs across India, so choose fabrics and layers according to your location.
+</p>
 
 <ul>
 <li><strong>Hot days:</strong> Cotton and linen blends are popular breathable options.</li>
@@ -119,19 +393,29 @@ footer p,footer a{color:#c9c4b9;font-size:12px}
 <li><strong>Cooler evenings:</strong> A light sweatshirt, overshirt or jacket may be useful.</li>
 </ul>
 
-<p>Always check garment care labels. Fabric blends can behave differently, even when they look similar.</p>
+<p>
+Always check garment care labels. Fabric blends can behave differently, even when they look similar.
+</p>
 
 <h2>6. Pay Attention to Fit</h2>
 
-<p>Comfort matters as much as appearance. When trying clothes, check whether you can sit, walk and move naturally. Pay attention to shoulder seams, sleeve length, waistbands and trouser length.</p>
+<p>
+Comfort matters as much as appearance. When trying clothes, check whether you can sit, walk and move naturally. Pay attention to shoulder seams, sleeve length, waistbands and trouser length.
+</p>
 
-<p>Do not assume that every brand uses identical sizing. Check measurements and return policies when shopping online.</p>
+<p>
+Do not assume that every brand uses identical sizing. Check measurements and return policies when shopping online.
+</p>
 
 <h2>7. Keep Footwear and Accessories Practical</h2>
 
-<p>Footwear should suit both the outfit and the activity. Everyday sneakers, casual shoes or sandals may work in different situations, depending on the setting.</p>
+<p>
+Footwear should suit both the outfit and the activity. Everyday sneakers, casual shoes or sandals may work in different situations, depending on the setting.
+</p>
 
-<p>A watch, belt, cap or simple bag can add usefulness to an outfit. You do not need many accessories. Choose items that fit your routine and work with clothes you already own.</p>
+<p>
+A watch, belt, cap or simple bag can add usefulness to an outfit. You do not need many accessories. Choose items that fit your routine and work with clothes you already own.
+</p>
 
 <h2>8. Avoid Common Casual-Wear Mistakes</h2>
 
@@ -143,16 +427,24 @@ footer p,footer a{color:#c9c4b9;font-size:12px}
 <li>Following every trend without considering personal preferences.</li>
 </ul>
 
-<p>Small, thoughtful decisions can make a wardrobe easier to use.</p>
+<p>
+Small, thoughtful decisions can make a wardrobe easier to use.
+</p>
 
 <h2>9. Shop Within Your Budget</h2>
 
-<p>You do not need expensive labels to build a useful casual wardrobe. Compare fabric, stitching, comfort, care requirements and return policies before purchasing.</p>
+<p>
+You do not need expensive labels to build a useful casual wardrobe. Compare fabric, stitching, comfort, care requirements and return policies before purchasing.
+</p>
 
-<p>Make a short list of wardrobe gaps and set a spending limit. Avoid buying something simply because it is popular online. A practical item that you use regularly may offer more value than something you wear only once.</p>
+<p>
+Make a short list of wardrobe gaps and set a spending limit. Avoid buying something simply because it is popular online. A practical item that you use regularly may offer more value than something you wear only once.
+</p>
 
 <div class="panel">
+
 <strong>THE DAPPER THEORY CHECKLIST</strong>
+
 <ul>
 <li>Does this item suit my everyday routine?</li>
 <li>Can I combine it with clothes I already own?</li>
@@ -160,28 +452,56 @@ footer p,footer a{color:#c9c4b9;font-size:12px}
 <li>Can I maintain it easily?</li>
 <li>Does it fit my budget?</li>
 </ul>
+
 </div>
 
 <h2>Final Thoughts</h2>
 
-<p>Casual style is about making everyday clothing work for your life. Start with useful basics, explore combinations, consider your local climate and choose comfort over unnecessary trends.</p>
+<p>
+Casual style is about making everyday clothing work for your life. Start with useful basics, explore combinations, consider your local climate and choose comfort over unnecessary trends.
+</p>
 
-<p>You do not need a completely new wardrobe to dress thoughtfully. Use what you own, make practical choices and develop your personal style gradually.</p>
+<p>
+You do not need a completely new wardrobe to dress thoughtfully. Use what you own, make practical choices and develop your personal style gradually.
+</p>
 
 <div class="panel">
+
 <strong>DAPPER THEORY NOTE</strong>
-<p>These are general style suggestions. Adapt them to your preferences, comfort, local weather and budget. Clothing sizes and product availability vary between brands.</p>
+
+<p>
+These are general style suggestions. Adapt them to your preferences, comfort, local weather and budget. Clothing sizes and product availability vary between brands.
+</p>
+
 </div>
 
-<p><strong>DAPPER THEORY — Style Is a Statement.</strong></p>
+<p>
+<strong>DAPPER THEORY — Style Is a Statement.</strong>
+</p>
 
-<a class="back" href="journal.html">← Back to the Style Journal</a>
+<a class="back" href="journal.html">
+← Back to the Style Journal
+</a>
+
 </main>
+
 <footer>
-<a class="logo" href="index.html">DAPPER <span>THEORY</span></a>
+
+<a class="logo" href="index.html">
+DAPPER <span>THEORY</span>
+</a>
+
 <p>STYLE IS A STATEMENT.</p>
-<p><a href="privacy-policy.html">Privacy</a> · <a href="disclaimer.html">Disclaimer</a> · <a href="contact.html">Contact</a></p>
+
+<p>
+<a href="privacy-policy.html">Privacy</a> ·
+<a href="disclaimer.html">Disclaimer</a> ·
+<a href="contact.html">Contact</a>
+</p>
+
 <p>© 2026 Dapper Theory. All rights reserved.</p>
+
 </footer>
+
 </body>
 </html>

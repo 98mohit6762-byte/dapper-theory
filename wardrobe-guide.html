@@ -4,7 +4,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <meta name="description" content="A practical guide to building a versatile men's wardrobe in India, from everyday essentials to seasonal dressing.">
+
 <title>How to Build a Versatile Wardrobe for Indian Men | Dapper Theory</title>
 
 <style>
@@ -15,9 +17,13 @@
   --muted: #77736b;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
@@ -70,7 +76,8 @@ nav {
   letter-spacing: .1em;
 }
 
-nav a:hover, footer a:hover {
+nav a:hover,
+footer a:hover {
   color: var(--gold);
 }
 
@@ -116,7 +123,9 @@ p, li {
   color: #4f4c45;
 }
 
-li { margin: 8px 0; }
+li {
+  margin: 8px 0;
+}
 
 .meta {
   font-size: 11px;
@@ -126,17 +135,21 @@ li { margin: 8px 0; }
   margin: 20px 0 35px;
 }
 
-/* Wardrobe article image */
+/* RESPONSIVE WARDROBE IMAGE */
+
 .article-hero {
+  width: 100%;
   margin: 28px 0 38px;
 }
 
 .article-hero img {
   display: block;
   width: 100%;
+  max-width: 100%;
   height: auto;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
+  aspect-ratio: auto;
+  object-fit: contain;
+  object-position: center;
   border-radius: 4px;
 }
 
@@ -146,6 +159,7 @@ li { margin: 8px 0; }
   color: var(--muted);
   text-align: center;
   font-style: italic;
+  line-height: 1.7;
 }
 
 .note {
@@ -172,24 +186,58 @@ footer {
   text-align: center;
 }
 
-footer p, footer a {
+footer p,
+footer a {
   color: #c9c4b9;
   font-size: 12px;
 }
 
-@media(max-width:600px) {
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
   header {
     align-items: flex-start;
     gap: 15px;
     flex-direction: column;
   }
 
-  nav { gap: 12px; }
+  nav {
+    gap: 12px;
+  }
 
-  main { padding-top: 46px; }
+  main {
+    padding: 46px 7% 65px;
+  }
+
+  h1 {
+    font-size: 38px;
+  }
+
+  .intro {
+    font-size: 19px;
+  }
+
+  .article-hero {
+    width: 100%;
+    margin: 25px 0 32px;
+  }
 
   .article-hero img {
-    aspect-ratio: 4 / 3;
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    object-position: center;
+  }
+
+  .article-hero figcaption {
+    font-size: 12px;
+    padding: 0 5px;
+  }
+
+  h2 {
+    font-size: 24px;
   }
 }
 </style>
@@ -197,10 +245,14 @@ footer p, footer a {
 
 <body>
 
-<div class="top">THE MODERN MAN'S GUIDE TO PERSONAL STYLE</div>
+<div class="top">
+  THE MODERN MAN'S GUIDE TO PERSONAL STYLE
+</div>
 
 <header>
-  <a class="logo" href="index.html">DAPPER <span>THEORY</span></a>
+  <a class="logo" href="index.html">
+    DAPPER <span>THEORY</span>
+  </a>
 
   <nav>
     <a href="index.html">Home</a>
@@ -212,7 +264,9 @@ footer p, footer a {
 
 <main>
 
-<div class="kicker">THE STYLE JOURNAL · WARDROBE GUIDE</div>
+<div class="kicker">
+  THE STYLE JOURNAL · WARDROBE GUIDE
+</div>
 
 <h1>How to Build a Versatile Wardrobe for Indian Men</h1>
 
@@ -220,15 +274,19 @@ footer p, footer a {
 A practical wardrobe is not about owning more clothes. It is about choosing pieces that work together, suit your climate and make everyday dressing easier.
 </p>
 
-<div class="meta">Dapper Theory Style Guide · 7 minute read</div>
+<div class="meta">
+  Dapper Theory Style Guide · 7 minute read
+</div>
 
 <!-- WARDROBE IMAGE -->
+
 <figure class="article-hero">
   <img
     src="wardrobe-guide.png"
     alt="Men's timeless wardrobe essentials including jackets, shirts, folded clothes and leather shoes"
     loading="eager"
   >
+
   <figcaption>
     Build a timeless wardrobe with versatile essentials that never go out of style.
   </figcaption>
@@ -358,6 +416,7 @@ A simple way to plan a purchase is to write down three outfits you could create 
 
 <div class="note">
 <strong>The Dapper Theory takeaway</strong>
+
 <p>
 A versatile wardrobe is built through thoughtful choices, not a large shopping list. Understand your routine, choose practical fabrics, explore combinations and take care of what you own.
 </p>
@@ -373,21 +432,32 @@ Personal style develops over time. You do not need an entirely new wardrobe to d
 The best wardrobe is one that works for your life and feels comfortable to wear.
 </p>
 
-<p><strong>DAPPER THEORY — Style Is a Statement.</strong></p>
+<p>
+<strong>DAPPER THEORY — Style Is a Statement.</strong>
+</p>
 
-<a class="back" href="journal.html">← Back to the Journal</a>
+<a class="back" href="journal.html">
+  ← Back to the Journal
+</a>
 
 </main>
 
 <footer>
-  <a class="logo" href="index.html">DAPPER <span>THEORY</span></a>
-  <p>STYLE IS A STATEMENT.</p>
-  <p>
-    <a href="privacy-policy.html">Privacy</a> ·
-    <a href="disclaimer.html">Disclaimer</a> ·
-    <a href="contact.html">Contact</a>
-  </p>
-  <p>© 2026 Dapper Theory. All rights reserved.</p>
+
+<a class="logo" href="index.html">
+  DAPPER <span>THEORY</span>
+</a>
+
+<p>STYLE IS A STATEMENT.</p>
+
+<p>
+  <a href="privacy-policy.html">Privacy</a> ·
+  <a href="disclaimer.html">Disclaimer</a> ·
+  <a href="contact.html">Contact</a>
+</p>
+
+<p>© 2026 Dapper Theory. All rights reserved.</p>
+
 </footer>
 
 </body>

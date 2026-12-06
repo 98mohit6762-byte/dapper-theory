@@ -1,48 +1,252 @@
+
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="A practical guide to building a versatile men's wardrobe in India, from everyday essentials to seasonal dressing.">
 <title>How to Build a Versatile Wardrobe for Indian Men | Dapper Theory</title>
+
 <style>
-:root{--ink:#171714;--paper:#f4f1eb;--gold:#b49a70;--muted:#77736b}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,sans-serif;line-height:1.8}
-a{color:inherit;text-decoration:none}.top{background:var(--gold);padding:10px 5%;font-size:10px;letter-spacing:.2em;font-weight:bold;text-align:center}
-header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ddd5c8}
-.logo{font-family:Georgia,serif;font-size:24px;font-weight:bold;letter-spacing:.06em}.logo span{color:#9b8058;font-weight:normal}
-nav{display:flex;gap:18px;flex-wrap:wrap;font-size:11px;text-transform:uppercase;letter-spacing:.1em}
-main{max-width:780px;margin:0 auto;padding:64px 7% 90px}
-.kicker{font-size:10px;letter-spacing:.22em;color:#9b8058;font-weight:bold;text-transform:uppercase}
-h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.2}h1{font-size:clamp(38px,7vw,62px);margin:14px 0 18px}h2{font-size:27px;margin:42px 0 12px}
-.intro{font-family:Georgia,serif;font-size:21px;color:var(--muted);line-height:1.55}
-p,li{font-size:16px;color:#4f4c45}li{margin:8px 0}.meta{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8b806e;margin:20px 0 35px}
-.note{background:#e9e2d6;padding:22px 25px;margin:32px 0;border-left:3px solid var(--gold)}
-.back{display:inline-block;margin-top:30px;border-bottom:1px solid var(--gold);padding-bottom:4px;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
-footer{background:var(--ink);color:var(--paper);padding:32px 7%;text-align:center}footer p,footer a{color:#c9c4b9;font-size:12px}
-@media(max-width:600px){header{align-items:flex-start;gap:15px;flex-direction:column}nav{gap:12px}main{padding-top:46px}}
+:root {
+  --ink: #171714;
+  --paper: #f4f1eb;
+  --gold: #b49a70;
+  --muted: #77736b;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Arial, sans-serif;
+  line-height: 1.8;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.top {
+  background: var(--gold);
+  padding: 10px 5%;
+  font-size: 10px;
+  letter-spacing: .2em;
+  font-weight: bold;
+  text-align: center;
+}
+
+header {
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd5c8;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: .06em;
+}
+
+.logo span {
+  color: #9b8058;
+  font-weight: normal;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+}
+
+nav a:hover, footer a:hover {
+  color: var(--gold);
+}
+
+main {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 64px 7% 90px;
+}
+
+.kicker {
+  font-size: 10px;
+  letter-spacing: .22em;
+  color: #9b8058;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+h1, h2 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(38px, 7vw, 62px);
+  margin: 14px 0 18px;
+}
+
+h2 {
+  font-size: 27px;
+  margin: 42px 0 12px;
+}
+
+.intro {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+p, li {
+  font-size: 16px;
+  color: #4f4c45;
+}
+
+li { margin: 8px 0; }
+
+.meta {
+  font-size: 11px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #8b806e;
+  margin: 20px 0 35px;
+}
+
+/* Wardrobe article image */
+.article-hero {
+  margin: 28px 0 38px;
+}
+
+.article-hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.article-hero figcaption {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  font-style: italic;
+}
+
+.note {
+  background: #e9e2d6;
+  padding: 22px 25px;
+  margin: 32px 0;
+  border-left: 3px solid var(--gold);
+}
+
+.back {
+  display: inline-block;
+  margin-top: 30px;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 4px;
+  font-size: 12px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+footer {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 32px 7%;
+  text-align: center;
+}
+
+footer p, footer a {
+  color: #c9c4b9;
+  font-size: 12px;
+}
+
+@media(max-width:600px) {
+  header {
+    align-items: flex-start;
+    gap: 15px;
+    flex-direction: column;
+  }
+
+  nav { gap: 12px; }
+
+  main { padding-top: 46px; }
+
+  .article-hero img {
+    aspect-ratio: 4 / 3;
+  }
+}
 </style>
 </head>
+
 <body>
+
 <div class="top">THE MODERN MAN'S GUIDE TO PERSONAL STYLE</div>
-<header><a class="logo" href="index.html">DAPPER <span>THEORY</span></a>
-<nav><a href="index.html">Home</a><a href="journal.html">Journal</a><a href="about.html">Our story</a><a href="contact.html">Contact</a></nav></header>
+
+<header>
+  <a class="logo" href="index.html">DAPPER <span>THEORY</span></a>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="journal.html">Journal</a>
+    <a href="about.html">Our story</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
 <main>
-<main>
+
 <div class="kicker">THE STYLE JOURNAL · WARDROBE GUIDE</div>
 
 <h1>How to Build a Versatile Wardrobe for Indian Men</h1>
 
-<p class="intro">A practical wardrobe is not about owning more clothes. It is about choosing pieces that work together, suit your climate and make everyday dressing easier.</p>
+<p class="intro">
+A practical wardrobe is not about owning more clothes. It is about choosing pieces that work together, suit your climate and make everyday dressing easier.
+</p>
 
 <div class="meta">Dapper Theory Style Guide · 7 minute read</div>
 
-<p>Building a versatile wardrobe in India comes with its own considerations. Hot summers, humid monsoons, cooler winters and different social occasions can all influence what you wear. Instead of buying every new trend, focus on clothes that suit your routine and can be styled in more than one way.</p>
+<!-- WARDROBE IMAGE -->
+<figure class="article-hero">
+  <img
+    src="images/wardrobe-guide.png"
+    alt="Men's timeless wardrobe essentials including jackets, shirts, folded clothes and leather shoes"
+    loading="eager"
+  >
+  <figcaption>
+    Build a timeless wardrobe with versatile essentials that never go out of style.
+  </figcaption>
+</figure>
+
+<p>
+Building a versatile wardrobe in India comes with its own considerations. Hot summers, humid monsoons, cooler winters and different social occasions can all influence what you wear. Instead of buying every new trend, focus on clothes that suit your routine and can be styled in more than one way.
+</p>
 
 <h2>1. Start With Your Everyday Routine</h2>
 
-<p>Before shopping, think about where you spend most of your time. A college student, an office professional and someone who works from home may need very different wardrobes.</p>
+<p>
+Before shopping, think about where you spend most of your time. A college student, an office professional and someone who works from home may need very different wardrobes.
+</p>
 
-<p>Look at your existing clothes and identify what you wear most often. Then make a list of genuine gaps. Some useful starting pieces include:</p>
+<p>
+Look at your existing clothes and identify what you wear most often. Then make a list of genuine gaps. Some useful starting pieces include:
+</p>
 
 <ul>
 <li>Plain T-shirts for relaxed everyday outfits.</li>
@@ -53,19 +257,29 @@ footer{background:var(--ink);color:var(--paper);padding:32px 7%;text-align:cente
 <li>Footwear suitable for your daily activities.</li>
 </ul>
 
-<p>These are suggestions, not a compulsory shopping list. Start with what your routine actually requires.</p>
+<p>
+These are suggestions, not a compulsory shopping list. Start with what your routine actually requires.
+</p>
 
 <h2>2. Build a Colour Palette</h2>
 
-<p>Choosing colours that work together makes it easier to create different outfits from fewer pieces. Neutral shades such as navy, white, cream, grey, black, beige and olive can be useful foundations.</p>
+<p>
+Choosing colours that work together makes it easier to create different outfits from fewer pieces. Neutral shades such as navy, white, cream, grey, black, beige and olive can be useful foundations.
+</p>
 
-<p>For example, a navy T-shirt may work with beige chinos, blue jeans or darker trousers. A white shirt can be paired with jeans for a relaxed look or tailored trousers for a more formal setting.</p>
+<p>
+For example, a navy T-shirt may work with beige chinos, blue jeans or darker trousers. A white shirt can be paired with jeans for a relaxed look or tailored trousers for a more formal setting.
+</p>
 
-<p>You can also include brighter colours, prints and patterns. Your wardrobe should reflect your own preferences rather than follow a strict colour rule.</p>
+<p>
+You can also include brighter colours, prints and patterns. Your wardrobe should reflect your own preferences rather than follow a strict colour rule.
+</p>
 
 <h2>3. Choose Fabrics for Indian Weather</h2>
 
-<p>India's climate varies considerably by region. A wardrobe that works in a dry, hot city may need different choices in a humid coastal area or a colder hill town.</p>
+<p>
+India's climate varies considerably by region. A wardrobe that works in a dry, hot city may need different choices in a humid coastal area or a colder hill town.
+</p>
 
 <ul>
 <li><strong>Hot weather:</strong> Cotton and linen are popular options for breathable everyday clothing. Check the fabric composition and care label before buying.</li>
@@ -76,7 +290,9 @@ footer{background:var(--ink);color:var(--paper);padding:32px 7%;text-align:cente
 
 <h2>4. Create Outfits for Real-Life Occasions</h2>
 
-<p>A useful wardrobe should make getting dressed easier for the situations you regularly experience.</p>
+<p>
+A useful wardrobe should make getting dressed easier for the situations you regularly experience.
+</p>
 
 <ul>
 <li><strong>Casual outing:</strong> A plain T-shirt, jeans and comfortable sneakers make a simple combination.</li>
@@ -88,7 +304,9 @@ footer{background:var(--ink);color:var(--paper);padding:32px 7%;text-align:cente
 
 <h2>5. Check Fit Before Buying</h2>
 
-<p>Clothing should allow comfortable movement and suit the occasion. When trying something on, check a few details:</p>
+<p>
+Clothing should allow comfortable movement and suit the occasion. When trying something on, check a few details:
+</p>
 
 <ul>
 <li>Shoulder seams sit comfortably near the shoulder edge.</li>
@@ -98,11 +316,15 @@ footer{background:var(--ink);color:var(--paper);padding:32px 7%;text-align:cente
 <li>The garment length works with the footwear you plan to wear.</li>
 </ul>
 
-<p>Online sizes can vary between brands. Check the size chart and return policy before placing an order.</p>
+<p>
+Online sizes can vary between brands. Check the size chart and return policy before placing an order.
+</p>
 
 <h2>6. Make Your Clothes Last Longer</h2>
 
-<p>Taking care of clothes can help you get more use from the wardrobe you already own.</p>
+<p>
+Taking care of clothes can help you get more use from the wardrobe you already own.
+</p>
 
 <ul>
 <li>Read the washing instructions on each garment.</li>
@@ -112,11 +334,15 @@ footer{background:var(--ink);color:var(--paper);padding:32px 7%;text-align:cente
 <li>Repair loose buttons or small stitching problems when practical.</li>
 </ul>
 
-<p>Not every garment needs the same care. Follow its label rather than using one washing method for everything.</p>
+<p>
+Not every garment needs the same care. Follow its label rather than using one washing method for everything.
+</p>
 
 <h2>7. Shop More Thoughtfully</h2>
 
-<p>Before buying a new item, consider these questions:</p>
+<p>
+Before buying a new item, consider these questions:
+</p>
 
 <ul>
 <li>Do I have a genuine use for this item?</li>
@@ -126,24 +352,43 @@ footer{background:var(--ink);color:var(--paper);padding:32px 7%;text-align:cente
 <li>Does the price make sense for my budget?</li>
 </ul>
 
-<p>A simple way to plan a purchase is to write down three outfits you could create with the new item and clothes you already own. If you cannot think of any practical combinations, consider waiting before buying it.</p>
+<p>
+A simple way to plan a purchase is to write down three outfits you could create with the new item and clothes you already own. If you cannot think of any practical combinations, consider waiting before buying it.
+</p>
 
 <div class="note">
 <strong>The Dapper Theory takeaway</strong>
-<p>A versatile wardrobe is built through thoughtful choices, not a large shopping list. Understand your routine, choose practical fabrics, explore combinations and take care of what you own.</p>
+<p>
+A versatile wardrobe is built through thoughtful choices, not a large shopping list. Understand your routine, choose practical fabrics, explore combinations and take care of what you own.
+</p>
 </div>
 
 <h2>Final Thoughts</h2>
 
-<p>Personal style develops over time. You do not need an entirely new wardrobe to dress thoughtfully. Start with your everyday needs, make use of the clothes you already have and add useful pieces gradually.</p>
+<p>
+Personal style develops over time. You do not need an entirely new wardrobe to dress thoughtfully. Start with your everyday needs, make use of the clothes you already have and add useful pieces gradually.
+</p>
 
-<p>The best wardrobe is one that works for your life and feels comfortable to wear.</p>
+<p>
+The best wardrobe is one that works for your life and feels comfortable to wear.
+</p>
 
 <p><strong>DAPPER THEORY — Style Is a Statement.</strong></p>
 
 <a class="back" href="journal.html">← Back to the Journal</a>
+
 </main>
-<footer><a class="logo" href="index.html">DAPPER <span>THEORY</span></a><p>STYLE IS A STATEMENT.</p>
-<p><a href="privacy-policy.html">Privacy</a> · <a href="disclaimer.html">Disclaimer</a> · <a href="contact.html">Contact</a></p>
-<p>© 2026 Dapper Theory. All rights reserved.</p></footer>
-</body></html>
+
+<footer>
+  <a class="logo" href="index.html">DAPPER <span>THEORY</span></a>
+  <p>STYLE IS A STATEMENT.</p>
+  <p>
+    <a href="privacy-policy.html">Privacy</a> ·
+    <a href="disclaimer.html">Disclaimer</a> ·
+    <a href="contact.html">Contact</a>
+  </p>
+  <p>© 2026 Dapper Theory. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

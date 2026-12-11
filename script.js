@@ -1,15 +1,12 @@
-const toggle = document.querySelector('.menu-toggle');
-const nav = document.querySelector('.nav');
-if (toggle && nav) {
-  toggle.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', String(open));
-    toggle.textContent = open ? '✕' : '☰';
-  });
-  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-    nav.classList.remove('open');
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.textContent = '☰';
-  }));
-}
-document.getElementById('year').textContent = new Date().getFullYear();
+document.addEventListener('DOMContentLoaded',()=>{const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.site-header nav');if(toggle&&nav)toggle.addEventListener('click',()=>nav.classList.toggle('open'));
+const button=document.getElementById('generate-look');if(button){const sets={
+everyday:{title:'The Considered Classic',desc:'An easy, balanced combination that feels polished without trying too hard.',items:['Textured overshirt or relaxed blazer','Clean crew-neck tee or Oxford shirt','Straight-leg chinos or dark denim','Minimal sneakers or suede loafers']},
+work:{title:'The Modern Professional',desc:'A confident work look with clean lines and thoughtful proportions.',items:['Unstructured blazer in navy or charcoal','Crisp shirt or fine-gauge knit','Tailored trousers with a clean break','Leather derby shoes or loafers']},
+date:{title:'The Evening Edit',desc:'Refined layers and a little texture make this look feel intentional.',items:['Dark overshirt or lightweight jacket','Open-collar shirt or premium knit','Tailored dark trousers','Chelsea boots or understated sneakers']},
+wedding:{title:'The Occasion Standard',desc:'A celebration-ready formula that respects the occasion while staying personal.',items:['Well-fitted suit in a suitable tone','Crisp shirt with considered collar shape','Coordinated belt and pocket detail','Polished formal shoes']},
+weekend:{title:'The Off-Duty Uniform',desc:'Comfortable proportions with one deliberate statement piece.',items:['Relaxed jacket, hoodie or overshirt','Plain tee or heavyweight sweatshirt','Relaxed denim or utility trousers','Retro sneakers or casual boots']}};
+const moods={refined:'The Refined',minimal:'The Minimal',bold:'The Statement',relaxed:'The Relaxed'};
+const palettes={earth:'Earth-Tone',monochrome:'Monochrome',navy:'Navy & Neutral',light:'Light & Fresh'};
+function update(){const o=document.getElementById('occasion').value,m=document.getElementById('mood').value,p=document.getElementById('palette').value;const d=sets[o];document.getElementById('look-title').textContent=moods[m]+' '+d.title;document.getElementById('look-desc').textContent=d.desc+' Colour direction: '+palettes[p]+'.';const ul=document.getElementById('look-items');ul.innerHTML='';d.items.forEach(x=>{const li=document.createElement('li');li.textContent=x;ul.appendChild(li)});const imgs={everyday:'photo-1617137968427-85924c800a22',work:'photo-1594938298603-c8148c4dae35',date:'photo-1529139574466-a303027c1d8b',wedding:'photo-1592878904946-b3cd8ae243d0',weekend:'photo-1523398002811-999ca8adec1b'};document.getElementById('look-image').style.backgroundImage=`linear-gradient(#0002,#0005),url(https://images.unsplash.com/${imgs[o]}?auto=format&fit=crop&w=900&q=85)`;}
+button.addEventListener('click',update);const copy=document.getElementById('save-look');if(copy)copy.addEventListener('click',async()=>{const txt=document.getElementById('look-title').textContent+'\\n'+document.getElementById('look-desc').textContent+'\\n'+[...document.querySelectorAll('#look-items li')].map(x=>'• '+x.textContent).join('\\n');try{await navigator.clipboard.writeText(txt);document.getElementById('copy-status').textContent='Outfit formula copied.'}catch(e){document.getElementById('copy-status').textContent='Copy is not available in this browser.'}});}
+});

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shop Menswear | Dapper Theory</title>
+<meta name="description" content="Shop considered menswear from Dapper Theory and selected labels. Explore everyday essentials, modern tailoring and premium pieces.">
+<meta name="theme-color" content="#10100f">
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="shop.css">
+<script defer src="shop.js"></script>
+</head>
+<body>
+<div class="announcement">THE DAPPER STORE · EVERYDAY TO EXCEPTIONAL</div>
+<header class="site-header">
+<a class="brand" href="index.html">DAPPER <i>THEORY</i><small>STYLE IS A STATEMENT</small></a>
+<button class="menu-toggle" aria-label="Toggle menu">☰</button>
+<nav><a href="index.html">Home</a><a class="active" href="shop.html">Shop</a><a href="collections.html">Collections</a><a href="style-lab.html">Style Lab</a><a href="mannequin.html">3D Studio</a><a href="guides.html">Guides</a></nav>
+<button class="cart-trigger" id="open-cart" type="button">BAG <span id="cart-count">0</span></button>
+</header>
+<main>
+<section class="shop-hero">
+<div><p class="eyebrow">THE DAPPER THEORY STORE</p><h1>Considered pieces.<br><em>Lasting style.</em></h1><p>Discover the Dapper Theory edit alongside carefully selected labels — from everyday essentials to elevated wardrobe investments.</p><a class="btn btn-gold" href="#catalog">SHOP THE EDIT ↓</a></div>
+<div class="shop-hero-image"><img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=1200&q=85" alt="Modern menswear editorial"></div>
+</section>
+<section class="shop-trust"><span>OWN-LABEL & SELECTED BRANDS</span><span>EVERYDAY + PREMIUM</span><span>SECURE CHECKOUT COMING SOON</span></section>
+<section class="shop-main section" id="catalog">
+<div class="section-head"><div><p class="eyebrow">THE CURRENT SELECTION</p><h2>Shop the <em>collection.</em></h2></div><p class="catalog-note">Illustrative launch catalogue · product availability to be confirmed</p></div>
+<div class="shop-controls"><label class="search-box"><span>⌕</span><input id="product-search" type="search" placeholder="Search pieces, categories..." aria-label="Search products"></label><div class="filter-row"><select id="category-filter" aria-label="Filter category"><option value="all">All categories</option><option value="shirts">Shirts</option><option value="t-shirts">T-shirts</option><option value="trousers">Trousers</option><option value="outerwear">Outerwear</option><option value="shoes">Shoes</option><option value="accessories">Accessories</option></select><select id="range-filter" aria-label="Filter price range"><option value="all">All price ranges</option><option value="affordable">Affordable</option><option value="premium">Premium</option></select><select id="brand-filter" aria-label="Filter brand"><option value="all">All labels</option><option value="own">Dapper Theory</option><option value="selected">Selected labels</option></select></div></div>
+<div class="catalog-meta"><span id="result-count">12 pieces</span><span>Prices shown in INR · sample listings</span></div>
+<div class="product-grid" id="product-grid" aria-live="polite"></div>
+</section>
+<section class="shop-story"><div><p class="eyebrow">THE DAPPER STANDARD</p><h2>One wardrobe.<br><em>More possibilities.</em></h2><p>Build a wardrobe that moves between occasions. Start with versatile essentials, then add the pieces that make it yours.</p><a class="text-link" href="guides.html">EXPLORE STYLE GUIDES ↗</a></div><img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=1000&q=85" alt="Menswear fabric and wardrobe details"></section>
+</main>
+<footer class="footer"><a class="brand" href="index.html">DAPPER <i>THEORY</i><small>STYLE IS A STATEMENT</small></a><div class="footer-links"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></div><p>© 2026 Dapper Theory. Product listings are sample catalogue content pending supplier and inventory confirmation.</p></footer>
+<div class="cart-backdrop" id="cart-backdrop"></div><aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true"><div class="cart-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag</h2></div><button id="close-cart" aria-label="Close bag">×</button></div><div id="cart-items" class="cart-items"><p class="empty-bag">Your bag is waiting for something considered.</p></div><div class="cart-bottom"><div class="cart-total"><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></div><p class="cart-disclaimer">Delivery, taxes and final availability are confirmed at checkout.</p><button id="checkout-button" class="btn btn-gold checkout-button" type="button" disabled>CHECKOUT UNAVAILABLE</button><small>Secure payment setup is required before orders can be accepted.</small></div></aside>
+</body></html>

@@ -23,3 +23,13 @@
 .guide-tile .guide-copy h2{font:25px 'Playfair Display';margin:10px 0;color:#eee9df}
 .guide-tile .guide-copy p{font-size:12px;line-height:1.65;color:#aaa69d;margin:0}
 @media(max-width:700px){.guide-catalog{grid-template-columns:1fr;gap:14px}.guide-tile{min-height:155px;grid-template-columns:38% 1fr}.guide-tile .guide-photo{min-height:155px}.guide-tile .guide-copy{padding:15px}.guide-tile .guide-copy h2{font-size:21px}}
+
+/* Visual backdrops for interactive studio pages */
+.tool-wrap,.try-wrap,.admin{
+  position:relative;
+  isolation:isolate;
+  background:
+    linear-gradient(90deg,rgba(16,16,15,.94),rgba(16,16,15,.78)),
+    url("dapper-hero.png") center 35%/cover no-repeat;
+}
+.tool-wrap>*,.try-wrap>*,.admin>*{position:relative}

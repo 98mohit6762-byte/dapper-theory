@@ -3,23 +3,27 @@ document.addEventListener('DOMContentLoaded',()=>{
  if(toggle&&nav)toggle.addEventListener('click',()=>nav.classList.toggle('open'));
  const generate=document.getElementById('generate-look');
  if(generate){
-  const map={everyday:'date',work:'work',date:'date',wedding:'wedding',weekend:'weekend'};
-  const labels={work:'Formal / Work',date:'Smart Casual',weekend:'Streetwear',wedding:'Wedding'};
+  const lookFor={everyday:'date',work:'work',date:'date',wedding:'wedding',weekend:'weekend'};
+  const names={work:'Formal / Work',date:'Smart Casual',weekend:'Streetwear',wedding:'Wedding'};
   generate.addEventListener('click',()=>{
    const occasion=document.getElementById('occasion').value;
    const mood=document.getElementById('mood').value;
    const palette=document.getElementById('palette').value;
-   const key=map[occasion]||'date';
+   const model=document.getElementById('model-style').value;
+   const backdrop=document.getElementById('backdrop').value;
+   const key=lookFor[occasion]||'date';
    document.querySelectorAll('.ai-look-card').forEach(card=>card.classList.toggle('is-selected',card.dataset.look===key));
-   const status=document.getElementById('look-status');
-   const moodText={refined:'Refined',minimal:'Minimal',bold:'Bold',relaxed:'Relaxed'}[mood];
-   const paletteText={earth:'Earth tones',monochrome:'Monochrome',navy:'Navy & neutrals',light:'Light & fresh'}[palette];
-   status.textContent='Your '+moodText+' '+(labels[key]||'Everyday')+' direction in '+paletteText+' is highlighted above.';
+   const words={refined:'Refined',minimal:'Minimal',bold:'Statement',relaxed:'Relaxed'};
+   const colours={earth:'Earth tones',monochrome:'Monochrome',navy:'Navy & neutrals',light:'Light & fresh'};
+   const models={classic:'Classic editorial model',modern:'Modern minimal model',street:'Street-style model'};
+   const scenes={studio:'dark studio',urban:'urban architecture',heritage:'heritage-inspired setting'};
+   document.getElementById('look-status').textContent='Your '+words[mood]+' '+(names[key]||'Everyday')+' direction in '+colours[palette]+' is highlighted. Visual direction: '+models[model]+' · '+scenes[backdrop]+'.';
    document.querySelector('.ai-results').scrollIntoView({behavior:'smooth',block:'start'});
   });
  }
  document.querySelectorAll('.save-look').forEach(button=>button.addEventListener('click',()=>{
-  button.classList.toggle('saved');button.textContent=button.classList.contains('saved')?'♥':'♡';
+  button.classList.toggle('saved');
+  button.textContent=button.classList.contains('saved')?'♥':'♡';
   button.setAttribute('aria-pressed',button.classList.contains('saved')?'true':'false');
  }));
 });

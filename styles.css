@@ -65,3 +65,10 @@
 .ai-how{max-width:1250px;margin:65px auto 0;padding-left:0;padding-right:0;border-top:1px solid var(--line)}
 @media(max-width:950px){.ai-look-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ai-generator-panel{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.ai-look-hero{grid-template-columns:1fr;gap:25px}.ai-hero-photo{height:290px}.ai-generator-panel{grid-template-columns:1fr;padding:18px;margin-bottom:55px}.ai-look-grid{grid-template-columns:1fr}.ai-card-image{height:390px}.ai-card-copy p:not(.eyebrow){min-height:0}.ai-how{padding-left:0;padding-right:0}}
+
+/* Expanded model and scene direction controls */
+.ai-generator-panel{grid-template-columns:repeat(2,minmax(0,1fr)) 1.1fr}
+.ai-generator-panel label{display:flex;flex-direction:column;justify-content:end;gap:8px}
+.ai-generator-panel select{min-height:46px}
+@media(min-width:951px){.ai-generator-panel{grid-template-columns:repeat(5,minmax(0,1fr)) 1.15fr}}
+@media(max-width:650px){.ai-generator-panel{grid-template-columns:1fr}}
